@@ -1,8 +1,10 @@
 <!-- Direção A: Aurora Neural. Todas as imagens moram neste repositório, em /assets, e trocam sozinhas entre tema claro e escuro. -->
+<a href="https://alvarotavares07.github.io/alvaro-tavares-portfolio/">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"/>
   <img alt="Álvaro Amorim, Analista de Sistemas" src="./assets/hero-dark.svg" width="100%"/>
 </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg"/>
