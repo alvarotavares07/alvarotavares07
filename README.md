@@ -1,183 +1,116 @@
+<!-- Banner animado -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,30:003333,60:005f5f,100:00fff5&height=280&section=header&text=Álvaro%20Tavares&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Analista%20de%20Sistemas%20%7C%20Automação%20Bancária%20%7C%20Integração%20de%20APIs&descColor=affffc&descAlignY=62&descSize=15&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:003b46,100:00e5d4&height=240&section=header&text=%C3%81lvaro%20Amorim&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Analista%20de%20Sistemas%20%E2%80%A2%20Integra%C3%A7%C3%A3o%20e%20APIs%20REST%20%E2%80%A2%20Belo%20Horizonte&descSize=16&descAlignY=58&descColor=b8fff9&animation=fadeIn" width="100%"/>
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=900&color=00FFF5&center=true&vCenter=true&width=740&lines=Analista+end-to-end%3A+do+requisito+ao+go-live+em+produção;RPA+com+S-Works+%2F+Evertec+em+ambiente+bancário+crítico;APIs+REST+%7C+Java+%7C+C%23+%7C+Postman+%7C+Swagger+%7C+Redis;OCR+com+Atomics+%7C+Logs+%7C+Debug+%7C+Monitoramento;Santander+%7C+Banco+Inter+%7C+Bradesco+%7C+BB+Americas;Devin+AI+%7C+GitHub+Copilot+%7C+Engenharia+de+Requisitos)](https://github.com/alvarotavares07)
-
-<br/>
-
-<a href="https://www.linkedin.com/in/alvaro-tavaress/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<!-- Frases digitando -->
+<a href="https://alvarotavares07.github.io/alvaro-tavares-portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00E5D4&center=true&vCenter=true&width=760&lines=Analista+de+Sistemas+no+cr%C3%A9dito+consignado+do+Santander;Integra%C3%A7%C3%A3o+de+sistemas+e+APIs+REST+em+bancos;Do+requisito+ao+c%C3%B3digo+e+%C3%A0+produ%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+de+processos+com+S-Works%2C+BPMN+e+OCR;J%C3%A1+atuei+como+Business+Analyst+e+Product+Owner;IA+aplicada+no+dia+a+dia%3A+Devin%2C+Copilot+e+agentes" alt="Frases sobre o meu trabalho"/>
 </a>
-&nbsp;
-<a href="mailto:alvarotavares07@outlook.com">
-  <img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://alvarotavares07.vercel.app">
-  <img src="https://img.shields.io/badge/Portfólio-005f5f?style=for-the-badge&logo=vercel&logoColor=00fff5"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=alvarotavares07&style=for-the-badge&color=00c9b1&label=visitas&abbreviated=true"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/alvaroamorim/"><img src="https://img.shields.io/badge/LinkedIn-%C3%81lvaro%20Amorim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://alvarotavares07.github.io/alvaro-tavares-portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-online-00b3a6?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="mailto:alvarotavares07@outlook.com"><img src="https://img.shields.io/badge/E--mail-fale%20comigo-0078D4?style=for-the-badge"/></a>
 
 </div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<br/>
 
 ## Sobre mim
 
-Trabalho como Analista de Sistemas com um perfil que cruza análise de negócio, entrega técnica e automação. Não fico só no papel de documentar requisitos — eu entro no processo, entendo a dor real do cliente, prototipo, automatizo e acompanho em produção.
+Sou Analista de Sistemas em Belo Horizonte, com cerca de 7 anos em TI, a maior parte em integração de sistemas no setor bancário. Hoje atuo na sustentação do crédito consignado do Santander (time RTB, Run the Bank), pela Evertec: investigo incidentes N2 e N3 em logs e métricas, ajusto regras e integrações, escrevo código quando é preciso e acompanho a correção até produção.
 
-Boa parte da minha experiência está no setor bancário. Já trabalhei em projetos para **Santander, Banco Inter, Bradesco e BB Americas**, em contextos onde qualquer erro custa caro e o prazo não espera. Aprendi a ser preciso.
+Antes disso trabalhei como Business Analyst e Product Owner, então gosto de começar pelo problema de negócio. Escrevo o requisito, desenho o fluxo em BPMN, valido o contrato da API no Postman e no Swagger e depois coloco a mão no código para entregar.
 
-Tenho experiência com **RPA usando S-Works (Evertec)**, integração de **APIs REST** validadas via Postman e Swagger, extração de dados por **OCR com Atomics**, e participei de uma migração de **Redis em ambiente Java** — desde o mapeamento de impacto até o monitoramento pós-deploy.
+Na plataforma S-Works desenho fluxos e regras de automação, configuro integrações com APIs externas e uso o Atomics para tipificar documentos e ler dados por OCR. Também já passei por Bradesco, Banco Inter, BB Americas, Oi (plataforma B2B) e pelo ERP da Prefeitura de Belo Horizonte. Antes da TI, fui chefe de contabilidade no setor público por 10 anos, o que ajuda muito quando a regra de negócio envolve dinheiro.
 
-Mais recentemente, incorporei **Devin AI e GitHub Copilot** no fluxo de trabalho — não como curiosidade, mas como acelerador real na análise de código, geração de testes e revisão de integrações.
+## Como eu trabalho
 
-O ciclo que costumo percorrer inteiro:
+```mermaid
+flowchart LR
+    A(["Problema de negócio"]) --> B["Requisito e regra<br/>BPMN, histórias de usuário"]
+    B --> C["Contrato da API<br/>Swagger, Postman"]
+    C --> D["Código e configuração<br/>C#, Java, SQL, S-Works"]
+    D --> E["Testes e homologação"]
+    E --> F[("Produção")]
+    F --> G["Sustentação N2 e N3<br/>logs, métricas, causa raiz"]
+    G -. melhoria contínua .-> A
 
+    classDef neg fill:#003b46,stroke:#00e5d4,color:#ffffff
+    classDef tec fill:#0d1117,stroke:#00e5d4,color:#e6fffd
+    classDef prod fill:#00e5d4,stroke:#003b46,color:#0d1117
+    class A,B neg
+    class C,D,E,G tec
+    class F prod
 ```
-levantamento de requisitos  →  prototipação  →  automação
-     integração  →  homologação  →  produção  →  monitoramento
-```
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<br/>
-
-## Stack
+## Tecnologias
 
 <div align="center">
 
-**⚙️ Automação & RPA**
+<img src="https://skillicons.dev/icons?i=java,spring,cs,py,ts,react,docker,openshift,redis,postman,githubactions,azure,grafana,figma,git,vscode&perline=8" alt="Tecnologias que uso"/>
 
-![RPA](https://img.shields.io/badge/RPA-S--Works%20%2F%20Evertec-005f5f?style=for-the-badge)
-![OCR](https://img.shields.io/badge/OCR-Atomics-007a7a?style=for-the-badge)
-![Regex](https://img.shields.io/badge/Regex-004d4d?style=for-the-badge&logo=gnu-bash&logoColor=00fff5)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-161b22?style=for-the-badge&logo=github&logoColor=00fff5)
-![Devin AI](https://img.shields.io/badge/Devin_AI-161b22?style=for-the-badge&logo=openai&logoColor=00fff5)
+<br/><br/>
 
-**🔗 APIs & Backend**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-00c9b1?style=for-the-badge&logo=fastapi&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**🧠 Análise & Produto**
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![BPMN](https://img.shields.io/badge/BPMN-Bizagi-1e3a8a?style=for-the-badge)
-![Scrum](https://img.shields.io/badge/Scrum-0ea5e9?style=for-the-badge)
-
-**🤖 IA & Dev**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![S-Works](https://img.shields.io/badge/S--Works-automa%C3%A7%C3%A3o-003b46?style=flat-square)
+![Atomics](https://img.shields.io/badge/Atomics-OCR-003b46?style=flat-square)
+![BPMN](https://img.shields.io/badge/BPMN-processos-003b46?style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-APIs-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat-square&logo=dynatrace&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum%20e%20Kanban-0ea5e9?style=flat-square)
+![ITIL 4](https://img.shields.io/badge/ITIL%204-5b2c83?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-161b22?style=flat-square&logo=githubcopilot&logoColor=white)
+![Devin](https://img.shields.io/badge/Devin-IA-161b22?style=flat-square)
 
 </div>
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<br/>
-
-## O que já entreguei
+## Projetos em destaque
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**🏦 Automação bancária**
+### [PropostaSimples](https://github.com/alvarotavares07/PropostaSimples)
+Gerador de propostas comerciais para MEIs, com prévia em tempo real e PDF feito no próprio navegador, sem servidor.
 
-Construí automações end-to-end para instituições como Santander, Banco Inter, Bradesco e BB Americas. O trabalho envolvia entender o processo de negócio, mapear exceções, desenvolver o fluxo em RPA com S-Works (Evertec) e acompanhar a estabilização em produção.
-
-Ambientes bancários não perdoam inconsistência — isso me ensinou a testar borda, documentar bem e monitorar de perto.
-
-</td>
-<td width="50%" valign="top">
-
-**🔗 Integração & suporte técnico**
-
-Integrei APIs REST em projetos de banking usando Postman e Swagger para validar contratos, identificar edge cases e dar suporte na homologação com times de dev e QA.
-
-Participei de uma migração de Redis em ambiente Java — desde o levantamento de impacto até o acompanhamento pós-deploy com análise de logs e métricas.
+`React` `TypeScript` `Playwright`
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**📄 OCR e processamento de documentos**
+### [Portfólio](https://github.com/alvarotavares07/alvaro-tavares-portfolio)
+Meu site profissional em português e inglês, focado em integração de sistemas e entrega de ponta a ponta.
 
-Utilizei Atomics para extração de dados de documentos em fluxos automatizados — reconhecimento de campos, tratamento de variações de layout e integração com sistemas downstream.
+`React` `Vite` `Tailwind`
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-**📋 Requisitos & produto**
+### [stocksAgents](https://github.com/alvarotavares07/stocksAgents)
+Agentes de IA que leem preço e notícias de uma ação e montam um relatório de tendência.
 
-Atuo na ponte entre negócio e tecnologia: levantamento de requisitos funcionais e não-funcionais, modelagem BPMN no Bizagi, prototipação no Figma, gestão de backlog no Jira e alinhamento com stakeholders em ciclos Scrum.
+`Python` `LangChain` `Streamlit`
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<br/>
-
 ## Atividade
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alvarotavares07&theme=tokyo-night&bg_color=000000&color=00fff5&line=00c9b1&point=affffc&area=true&area_color=005f5f&hide_border=true&radius=8" width="98%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alvarotavares07/alvarotavares07/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alvarotavares07/alvarotavares07/output/snake-light.svg"/>
+  <img alt="Animação da cobrinha percorrendo meu gráfico de contribuições" src="https://raw.githubusercontent.com/alvarotavares07/alvarotavares07/output/snake-dark.svg"/>
+</picture>
 
 </div>
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<br/>
-
-## Contato
-
-Se você chegou até aqui, provavelmente está procurando alguém que entenda tanto de negócio quanto de sistema — e que consiga transitar entre os dois sem precisar de intermediário. É isso que eu faço.
-
-Pode me chamar pelo LinkedIn ou mandar um e-mail. Respondo rápido.
-
 <div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5d4,55:003b46,100:0d1117&height=110&section=footer" width="100%"/>
 
-<a href="https://www.linkedin.com/in/alvaro-tavaress/">
-  <img src="https://img.shields.io/badge/LinkedIn-Álvaro%20Tavares-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:alvarotavares07@outlook.com">
-  <img src="https://img.shields.io/badge/E--mail-alvarotavares07%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://alvarotavares07.vercel.app">
-  <img src="https://img.shields.io/badge/Portfólio-alvarotavares07.vercel.app-005f5f?style=for-the-badge&logo=vercel&logoColor=00fff5"/>
-</a>
-
-<br/><br/>
+</div>
